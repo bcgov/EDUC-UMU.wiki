@@ -1,0 +1,1 @@
+The wiki for this project references and explains all external technologies used. For information on using the project in OpenShift or locally, consult the [README](https://github.com/bcgov/EDUC-UMU/blob/master/README.md)
